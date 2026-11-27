@@ -18,10 +18,11 @@ An interactive portfolio dashboard built with **R Shiny**, **ggplot2** and **qua
 |---|---|
 | Step 1 | Data source, package install/load, `getSymbols()` fetch with error handling and fallbacks |
 | Step 2 | Shiny UI skeleton, interactive widgets (date range, time frame, chart type), ggplot2 chart |
-| Step 3 | Moving Averages overlay, RSI and MACD panels with on/off toggles |
+| Step 3 | Assignment 5 indicators (SMA, RSI, MACD) as overlays/panels with on/off toggles |
 | Step 4 | Trading rules (Buy/Sell/Hold), signal annotations, signal table and KPIs |
 
 ## Features
+- Indicators and crossover rules use my own Assignment 5 base-R functions (`sma`, `ema`, `macd`, `rsi`, `crossover`, `crossunder`) – see https://github.com/MajellaNkadi/BDA400-A05-Technical-Analysis
 - Multiple symbols, three data sources, missing-data handling (`na.omit`, `tryCatch`)
 - Daily / Weekly / Monthly time frames (`to.weekly`, `to.monthly`)
 - Customizable MA periods, RSI period and RSI buy/sell levels
